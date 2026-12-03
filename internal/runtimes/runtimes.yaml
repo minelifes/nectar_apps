@@ -20,6 +20,7 @@ runtimes:
     kinds: [web, worker, cron, task]
     artifact: { kind: file, accept: [".jar"], path: /app/app.jar }
     versions:
+      - { id: "27", label: "Java 27",     image: "eclipse-temurin:27-jre" }
       - { id: "25", label: "Java 25 LTS", image: "eclipse-temurin:25-jre" }
       - { id: "21", label: "Java 21 LTS", image: "eclipse-temurin:21-jre", default: true }
       - { id: "17", label: "Java 17 LTS", image: "eclipse-temurin:17-jre" }
