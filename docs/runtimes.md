@@ -7,7 +7,7 @@ node (Server → Disk → Retention).
 
 | Type | Upload | Versions | Image |
 |---|---|---|---|
-| **Java (JAR)** | an executable `.jar` | 25 LTS, 21, 17, 11, 8 | Eclipse Temurin JRE |
+| **Java (JAR)** | an executable `.jar` | 27, 25 LTS, 21, 17, 11, 8 | Eclipse Temurin JRE |
 | **Native binary** | one executable (Go, Rust, C/C++, Zig …) | Debian, Alpine, distroless, static | matching base image |
 | **Static website / SPA** | zip of `dist/` or `build/` | nginx | nginx (SPA fallback to `index.html`) |
 | **Node.js** | zip with `package.json` | 24, 22, 20 | official `node` |

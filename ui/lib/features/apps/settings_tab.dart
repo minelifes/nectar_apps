@@ -484,11 +484,11 @@ class _SettingsTabState extends ConsumerState<SettingsTab> {
                   ),
               ],
             ),
-            const SizedBox(height: 12),
+            const SizedBox(height: 24),
             Wrap(
               spacing: 16,
               runSpacing: 12,
-              crossAxisAlignment: WrapCrossAlignment.center,
+              crossAxisAlignment: WrapCrossAlignment.start,
               children: [
                 field(
                   _cpu,
