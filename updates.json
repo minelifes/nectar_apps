@@ -5,6 +5,26 @@
       "stable": [
         {
           "component": "panel",
+          "version": "1.0.30",
+          "channel": "stable",
+          "image": "ghcr.io/minelifes/nectar-apps@sha256:1d5e94432ec5e5ef5fd2242f9d9fcdb1b0c699637270f21bc64252f858b9cbf2",
+          "kind": "patch",
+          "security": false,
+          "breaking": false,
+          "api_version": 1,
+          "requires": {
+            "gateway_api": [
+              1
+            ],
+            "min_gateway": "0.2.0"
+          },
+          "migrations": false,
+          "notes": "- UI web fix. Added 27 java",
+          "previous": "1.0.29",
+          "published_at": "2026-12-03T14:56:42+00:00"
+        },
+        {
+          "component": "panel",
           "version": "1.0.29",
           "channel": "stable",
           "image": "ghcr.io/minelifes/nectar-apps@sha256:e0bd6d27eee7852d5e32b78eda64a1c26c7007ac74ba033d1ca9af93e048225f",
@@ -582,31 +602,31 @@
           "notes": "",
           "previous": "1.0.0",
           "published_at": "2026-10-30T01:47:24+00:00"
-        },
-        {
-          "component": "panel",
-          "version": "1.0.0",
-          "channel": "stable",
-          "image": "ghcr.io/minelifes/nectar-apps@sha256:bc41fef57933a8ab1eebb29d356b75a20762571c42c6602682b9ea5f7d379d27",
-          "kind": "major",
-          "security": false,
-          "breaking": false,
-          "api_version": 1,
-          "requires": {
-            "gateway_api": [
-              1
-            ],
-            "min_gateway": "0.2.0"
-          },
-          "migrations": true,
-          "notes": "- fix tests\n- fix CI errors\n- init push",
-          "previous": null,
-          "published_at": "2026-10-30T00:46:58+00:00"
         }
       ],
       "beta": [
         {
           "component": "panel",
+          "version": "1.0.30",
+          "channel": "stable",
+          "image": "ghcr.io/minelifes/nectar-apps@sha256:1d5e94432ec5e5ef5fd2242f9d9fcdb1b0c699637270f21bc64252f858b9cbf2",
+          "kind": "patch",
+          "security": false,
+          "breaking": false,
+          "api_version": 1,
+          "requires": {
+            "gateway_api": [
+              1
+            ],
+            "min_gateway": "0.2.0"
+          },
+          "migrations": false,
+          "notes": "- UI web fix. Added 27 java",
+          "previous": "1.0.29",
+          "published_at": "2026-12-03T14:56:42+00:00"
+        },
+        {
+          "component": "panel",
           "version": "1.0.29",
           "channel": "stable",
           "image": "ghcr.io/minelifes/nectar-apps@sha256:e0bd6d27eee7852d5e32b78eda64a1c26c7007ac74ba033d1ca9af93e048225f",
@@ -1184,29 +1204,9 @@
           "notes": "",
           "previous": "1.0.0",
           "published_at": "2026-10-30T01:47:24+00:00"
-        },
-        {
-          "component": "panel",
-          "version": "1.0.0",
-          "channel": "stable",
-          "image": "ghcr.io/minelifes/nectar-apps@sha256:bc41fef57933a8ab1eebb29d356b75a20762571c42c6602682b9ea5f7d379d27",
-          "kind": "major",
-          "security": false,
-          "breaking": false,
-          "api_version": 1,
-          "requires": {
-            "gateway_api": [
-              1
-            ],
-            "min_gateway": "0.2.0"
-          },
-          "migrations": true,
-          "notes": "- fix tests\n- fix CI errors\n- init push",
-          "previous": null,
-          "published_at": "2026-10-30T00:46:58+00:00"
         }
       ]
     }
   },
-  "updated_at": "2026-11-14T23:01:41+00:00"
+  "updated_at": "2026-12-03T14:56:42+00:00"
 }
